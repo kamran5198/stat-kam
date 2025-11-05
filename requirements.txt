@@ -1,0 +1,37 @@
+# Statistical Modeling Educational Game - Requirements
+
+## Runtime Environment
+- Node.js version 16 or higher
+- npm (Node Package Manager)
+
+## Key Dependencies
+- React 18.x
+- TypeScript 5.x
+- Vite 5.x
+- React Router DOM 6.x
+- Tailwind CSS 3.x
+- Shadcn/ui components
+- Recharts for data visualization
+- Lucide React for icons
+- TanStack Query for data fetching
+
+## Development Dependencies
+- Vite SWC plugin for React
+- ESLint for code linting
+- Tailwind CSS and related plugins
+- TypeScript ESLint
+
+## Build and Deployment
+- Vercel or similar hosting platform supporting Node.js
+- Build command: npm run build
+- Output directory: dist/
+
+## Installation Instructions
+1. Clone the repository
+2. Run `npm install` to install all dependencies
+3. Run `npm run dev` to start the development server
+4. Access the application at http://localhost:8080
+
+## Supported Browsers
+- Modern browsers (Chrome, Firefox, Safari, Edge)
+- ES6+ JavaScript support required
